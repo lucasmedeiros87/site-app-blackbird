@@ -1,7 +1,6 @@
 import type React from "react"
 import type { Metadata } from "next"
 import { Poppins } from "next/font/google"
-import { Analytics } from "@vercel/analytics/next"
 import { Suspense } from "react"
 import "./globals.css"
 
@@ -37,7 +36,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "EscudoPro: Segurança e Privacidade Total para seu Android",
     description:
-      "Proteja seu Android contra aplicativos perigosos, rastreadores e golpes. O EscudoPro usa inteligência artificial para garantir sua privacidade. Baixe agora e tenha segurança de verdade.",
+      "Proteja seu Android contra aplicativos perigosos, rastreadores e golpes. O EscudoPro usa inteligência artificial para garantir sua privacidade e segurança digital.",
     images: ["/og-image.jpg"],
   },
 }
@@ -76,7 +75,6 @@ export default function RootLayout({
       </head>
       <body className={`${poppins.variable} font-sans antialiased`}>
         <Suspense fallback={null}>{children}</Suspense>
-        <Analytics />
       </body>
     </html>
   )
