@@ -48,13 +48,7 @@ export default function ExcluirContaPage() {
                   Sentimos muito em vê-lo partir. Preencha o formulário ao lado para solicitar a exclusão da sua conta
                   do EscudoPro.
                 </p>
-                <div className="relative w-64 h-64">
-                  <img
-                    src="/security-icons-phishing-hacker-privacy-illustratio.jpg"
-                    alt="Ícones de segurança"
-                    className="w-full h-full object-contain opacity-50"
-                  />
-                </div>
+                
               </div>
 
               <div className="bg-gray-900 p-8 rounded-2xl border border-gray-800">

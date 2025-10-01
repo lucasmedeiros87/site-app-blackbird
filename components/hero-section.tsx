@@ -23,17 +23,7 @@ export function HeroSection() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-20 items-center min-h-[calc(100vh-80px)] pt-20 pb-12">
           {/* Left Column - Text Content */}
           <div className="space-y-6 lg:space-y-8 text-left order-2 lg:order-1">
-            <div className="inline-flex items-center gap-3 bg-[#d4a24a]/10 backdrop-blur-sm px-4 py-2 rounded-full border border-[#d4a24a]/30">
-              <div className="relative w-8 h-8">
-                <Image
-                  src="/logo.avif"
-                  alt="EscudoPro - Ícone do aplicativo de segurança"
-                  fill
-                  className="object-contain"
-                />
-              </div>
-              <span className="text-base lg:text-lg font-semibold text-white">escudopro</span>
-            </div>
+            
 
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold text-white leading-tight text-balance">
               Baixe o app e nunca mais se preocupe com <span className="text-[#d4a24a]">segurança</span>.
@@ -43,7 +33,19 @@ export function HeroSection() {
               Experimente agora. Faça o download e proteja seu dispositivo.
             </p>
 
-            <div className="pt-2">
+            <div className="pt-2 flex flex-col sm:flex-row items-start sm:items-center gap-4">
+              <div className="inline-flex items-center gap-3 bg-[#d4a24a]/10 backdrop-blur-sm px-4 py-2 rounded-full border border-[#d4a24a]/30">
+                <div className="relative w-8 h-8">
+                  <Image
+                    src="/logo.avif"
+                    alt="EscudoPro - Ícone do aplicativo de segurança"
+                    fill
+                    className="object-contain"
+                  />
+                </div>
+                <span className="text-base lg:text-lg font-semibold text-white">escudopro</span>
+              </div>
+
               <Button
                 size="lg"
                 className="bg-[#d4a24a] hover:bg-[#e5b75f] text-black px-6 sm:px-8 py-5 sm:py-6 text-sm sm:text-base font-bold rounded-xl transition-all hover:scale-105 hover:shadow-xl hover:shadow-[#d4a24a]/30 w-full sm:w-auto"
@@ -76,26 +78,20 @@ export function HeroSection() {
                 aria-label="Mockup de laptop exibindo o aplicativo EscudoPro"
               >
                 <div className="w-full h-full bg-black rounded-lg p-3 sm:p-4 flex items-center justify-center">
-                  <div className="w-14 sm:w-16 lg:w-20 h-14 sm:h-16 lg:h-20 bg-[#d4a24a]/20 rounded-full flex items-center justify-center">
-                    <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#d4a24a]">P</div>
+                  <div className="relative w-14 sm:w-16 lg:w-20 h-14 sm:h-16 lg:h-20">
+                    <Image src="/laptop-logo.avif" alt="Logo EscudoPro" fill className="object-contain" />
                   </div>
                 </div>
               </div>
 
-              <div
-                className="absolute top-12 sm:top-16 lg:top-20 right-0 w-[180px] sm:w-[210px] lg:w-[240px] aspect-[9/19] bg-gradient-to-br from-gray-900 to-black rounded-[2rem] sm:rounded-[2.5rem] border-3 sm:border-4 border-gray-800 shadow-2xl overflow-hidden"
-                role="img"
-                aria-label="Aplicativo EscudoPro rodando em um smartphone Android, exibindo a tela de boas-vindas com botão de iniciar proteção"
-              >
-                <div className="w-full h-full bg-gradient-to-br from-gray-900 via-black to-gray-800 p-4 sm:p-6 flex flex-col items-center justify-center">
-                  <div className="w-16 sm:w-20 lg:w-24 h-16 sm:h-20 lg:h-24 bg-[#d4a24a] rounded-full flex items-center justify-center mb-4 sm:mb-6 glow-gold-strong">
-                    <div className="text-3xl sm:text-4xl lg:text-5xl font-bold text-black">P</div>
-                  </div>
-                  <div className="w-full bg-[#d4a24a] text-black text-center py-2 sm:py-3 rounded-lg font-bold text-xs sm:text-sm">
-                    Iniciar proteção
-                  </div>
-                </div>
-              </div>
+              <Image
+                src="/images/design-mode/2ca6cd_411e7b2e2bc4478aa34512c6a264d72a~mv2.avif"
+                alt="Interface do aplicativo EscudoPro"
+                width={288}
+                height={576}
+                className="absolute top-12 sm:top-16 lg:top-20 right-0 w-[216px] sm:w-[252px] lg:w-[288px] h-auto object-contain shadow-2xl"
+                priority
+              />
 
               <div
                 className="absolute bottom-0 left-6 sm:left-10 w-[150px] sm:w-[180px] lg:w-[200px] h-[105px] sm:h-[125px] lg:h-[140px] bg-gradient-to-br from-gray-800 to-gray-900 rounded-lg border border-gray-700 shadow-2xl transform rotate-3"
