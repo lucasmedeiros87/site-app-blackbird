@@ -2,7 +2,10 @@ import Image from "next/image"
 
 export function FeaturesSection() {
   return (
-    <section className="relative bg-gradient-to-b from-[#d4a24a] to-[#b8883a] py-12 sm:py-16 lg:py-20">
+    <section
+      id="funcionalidades"
+      className="relative bg-gradient-to-b from-[#d4a24a] to-[#b8883a] py-12 sm:py-16 lg:py-20"
+    >
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold text-black text-center mb-10 sm:mb-12 lg:mb-16">

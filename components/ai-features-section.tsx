@@ -2,7 +2,7 @@ import { Brain, Shield, AlertTriangle } from "lucide-react"
 
 export function AIFeaturesSection() {
   return (
-    <section className="relative bg-black py-12 sm:py-16 lg:py-20">
+    <section id="ia" className="relative bg-black py-12 sm:py-16 lg:py-20">
       <div className="container mx-auto px-4">
         <div className="relative">
           {/* First Block - Image Left, Text Right */}

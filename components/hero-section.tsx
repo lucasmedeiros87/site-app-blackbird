@@ -5,7 +5,10 @@ import Image from "next/image"
 
 export function HeroSection() {
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden bg-gradient-to-br from-gray-900 via-black to-gray-800">
+    <section
+      id="inicio"
+      className="relative min-h-screen flex items-center overflow-hidden bg-gradient-to-br from-gray-900 via-black to-gray-800"
+    >
       <div
         className="absolute inset-0 opacity-[0.03]"
         style={{

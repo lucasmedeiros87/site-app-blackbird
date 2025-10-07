@@ -1,9 +1,8 @@
-//```tsx file="components/contact-section.tsx"
 import { Button } from "@/components/ui/button"
 
 export function ContactSection() {
   return (
-    <section className="relative py-32 bg-black overflow-hidden">
+    <section id="contato" className="relative py-32 bg-black overflow-hidden">
       {/* Gradient background */}
       <div className="absolute inset-0 bg-gradient-to-b from-black via-gray-900 to-black" />
 
