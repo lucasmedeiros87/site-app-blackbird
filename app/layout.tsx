@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   title: "EscudoPro: Segurança e Privacidade Total para seu Android",
   description:
     "Proteja seu Android contra aplicativos perigosos, rastreadores e golpes. O EscudoPro usa inteligência artificial para garantir sua privacidade. Baixe agora e tenha segurança de verdade.",
+  metadataBase: new URL("https://escudopro.com"),
   generator: "v0.app",
   openGraph: {
     title: "EscudoPro: Segurança e Privacidade Total para seu Android",
